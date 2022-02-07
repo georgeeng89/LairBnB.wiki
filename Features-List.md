@@ -1,1 +1,5 @@
-List of features for MVP.
+## 1. New account, Login, and Logout.
+- 
+- 
+## 2.
+## 3.
