@@ -1,5 +1,5 @@
-Welcome to the LairBnB wiki!
+## Welcome to the LairBnB wiki!
 
-This project is a clone of Air BnB. Enjoy!!
+## This project is a clone of Air BnB. Enjoy!!
 
 ## [Features List](https://github.com/georgeeng89/LairBnB/wiki/Features-List)
